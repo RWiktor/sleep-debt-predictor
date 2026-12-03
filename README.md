@@ -6,6 +6,8 @@ model klasyfikacyjny w postaci aplikacji webowej w Streamlit.
 
 **Autorzy:** Maciej Dziura, Wiktor Rybakowski, Kuba Stanaszek
 
+**Demo:** https://sleep-debt-predictor.streamlit.app/
+
 ## Dane
 
 Zbiór [Sleep Debt and Screen Time: Late-Night Phone Habits](https://www.kaggle.com/datasets/samartalwar/sleep-debt-and-screen-time-late-night-phone-habits)
