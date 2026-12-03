@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit (sekrety)
+.streamlit/secrets.toml
+
+# Dane i pliki lokalne
+*.csv
+*.pdf
+.env
+
+# Edytory / system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

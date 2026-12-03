@@ -1,0 +1,7 @@
+-r requirements.txt
+jupyter
+ipywidgets
+kagglehub
+matplotlib
+seaborn
+xgboost
